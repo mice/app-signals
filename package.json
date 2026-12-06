@@ -1,0 +1,12 @@
+{
+  "name": "com.app.signals",
+  "displayName": "Signals",
+  "version": "1.0.1",
+  "unity": "2022.3",
+  "description": "A lightweight signal and event dispatch library for Unity.",
+  "keywords": [
+    "signals",
+    "events",
+    "messaging"
+  ]
+}
